@@ -1,5 +1,9 @@
 function moveScenery() {
   // TODO 2: Move background scenery based on current level speed
+for(var 1 + 0; 1 < scenery.building.instances.lrngth; i++){
+  var buildingInstance = scenery.building.instances[i];
+  buildingInstance.x += buildingInstanc.speedX - currentLevel.speed
+ }
 }
 
 function generateLevel() {

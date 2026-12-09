@@ -85,7 +85,7 @@ game.checkCirclePosition(circles[4]);
             }
             
             // TODO 6 : YOUR CODE STARTS HERE //////////////////////
-            
+if ( circle.y > )            
 
 
             // YOUR TODO 6 CODE ENDS HERE //////////////////////////
