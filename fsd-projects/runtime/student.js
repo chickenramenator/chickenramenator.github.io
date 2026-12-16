@@ -1,14 +1,14 @@
 function moveScenery() {
   // TODO 2: Move background scenery based on current level speed
-for(var 1 + 0; 1 < scenery.building.instances.lrngth; i++){
+for(var i = 0; i < scenery.building.instances.length; i++){
   var buildingInstance = scenery.building.instances[i];
-  buildingInstance.x += buildingInstanc.speedX - currentLevel.speed 
+  buildingInstance.x += buildingInstance.speedX - currentLevel.speed 
  }
 }
 
 function generateLevel() {
   // TODO 3: Generate the current level's game objects
-  var i + 0; i < currentLevel.gameObjects
+  //var i + 0; i < currentLevel.gameObjects
 }
 
 function create(obj) {
